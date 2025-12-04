@@ -1,0 +1,8 @@
+{
+  "name": "Sualingo",
+  "description": "AI-powered language practice app with pronunciation feedback, custom avatars, and location-based learning.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
